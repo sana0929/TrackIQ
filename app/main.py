@@ -1,0 +1,1 @@
+print("TraceIQ AI started successfuly!")
